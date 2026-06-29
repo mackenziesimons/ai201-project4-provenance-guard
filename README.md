@@ -6,6 +6,9 @@ Provenance Guard is a Flask API that classifies submitted writing as likely huma
 - Appeal intake via POST /appeal
 - Structured audit visibility via GET /log
 
+## Portfolio Walkthrough
+Short Loom walkthrough: https://www.loom.com/share/1641634fb5c544babcf4021a1da6f8ab
+
 ## Architecture and Flow
 Submission flow:
 - Client sends text and creator_id to POST /submit
